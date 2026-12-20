@@ -1,0 +1,19 @@
+{
+  "name": "VANTIQ \u2014 Understand the market. Master your strategy",
+  "short_name": "VANTIQ",
+  "description": "VANTIQ 5.7 educational paper trading simulator with multi-asset market simulation, exchange-aware sessions, order execution, replay and strategy testing.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b121a",
+  "theme_color": "#0b121a",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
